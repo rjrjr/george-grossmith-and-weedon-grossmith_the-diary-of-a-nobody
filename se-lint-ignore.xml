@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <se-lint-ignore>
+	<file path="introduction.xhtml">
+		<ignore code="m-030">
+			<reason>Mr. Pooter is fictitious, this “introduction” is part of the story</reason>
+		</ignore>
+	</file>
 	<file path="chapter-8.xhtml">
 		<ignore code="t-007">
 			<reason>The ’s is part of the play’s title, “Gone to my Uncle’s”</reason>
