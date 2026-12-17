@@ -50,3 +50,17 @@ section[epub|type~="dedication"] > *{
 	}
 }
 /* End centered dedications */
+
+/* Letters */
+[epub|type~="z3998:salutation"]{
+	font-variant: small-caps;
+}
+[epub|type~="z3998:signature"]{
+	font-variant: small-caps;
+}
+
+footer{
+	margin-top: 1em;
+	text-align: right;
+}
+/* End letter */
