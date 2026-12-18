@@ -54,3 +54,15 @@ footer{
 	text-align: right;
 }
 /* End letter */
+
+/* Diary entries */
+
+[epub|type~="z3998:diary-entry"]{
+	margin-top: 1em;
+}
+
+time{
+	font-variant: small-caps;
+}
+
+/* End diary entries */
